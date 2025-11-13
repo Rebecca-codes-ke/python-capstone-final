@@ -1,0 +1,10 @@
+{
+  "OPENWEATHER_API_KEY": "07403a62f794cbee5c6106bcf636e81c",
+  "GOOGLE_MAPS_API_KEY": "AIzaSyDbK2hocBHy_Z4nXmGJuVcRVPReEKfys6w",
+  "DISTANCE_MATRIX_API": "AIzaSyCY-dK0y980LyGY-Rnpx9XTMD4bBClQGHE",
+  "ORIGIN": "Roysambu, Nairobi, Kenya",
+  "DESTINATION": "Nyati Drive, Garden Estate, Nairobi, Kenya",
+  "MODE": "Public Transport",
+  "ORIGIN_LAT": -1.2075,
+  "ORIGIN_LON": 36.8945
+}
